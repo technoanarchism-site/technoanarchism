@@ -1587,12 +1587,12 @@
     // to GitHub Pages or any static hosting.
     // =========================================================================
     const FORUM_CONFIG = {
-      repo: ''technoanarchism-site/techno-archive,          // e.g. 'username/technoanarchism-archive'
-      repoId: ''R_kgDOWmfiIQ,        // from giscus.app
-      category: 'General',
-      categoryId: ''DIC_kwDOWmfiIc4DOro1,    // from giscus.app
-      externalUrl: ''    // optional fallback link (Matrix / Telegram / forum)
-    };
+  repo: 'technoanarchism-site/technoanarchism',
+  repoId: 'R_kgDOWmfiIQ',
+  category: 'General',
+  categoryId: 'DIC_kwDOWmfiIc4DOro1',
+  externalUrl: '' // optional fallback link (Matrix / Telegram / forum)
+};
 
     function isGiscusConfigured() {
       return Boolean(FORUM_CONFIG.repo && FORUM_CONFIG.repoId && FORUM_CONFIG.categoryId);
